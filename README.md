@@ -1,14 +1,7 @@
 # Практична Робота №5: Базова Архітектура
 
-### Стек Технологій
 
-Бекенд: Node.js, Express (створення API)
 
-База Даних: SQLite (файлова, безсерверна БД: server/restaurant.db)
-
-Клієнт: Vanilla HTML, CSS, JavaScript (Fetch API)
-
----
 
 ## Інструкція для Запуску
 
